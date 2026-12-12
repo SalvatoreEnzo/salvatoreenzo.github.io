@@ -130,9 +130,20 @@ strong { font-weight: 650; }
 
 /* Desktop profile layout */
 @media (min-width: 1000px) {
+  :root {
+    --wrap: 1120px;
+  }
+
   .hero {
-    grid-template-columns: minmax(0, 690px) 230px;
-    column-gap: 44px;
-    justify-content: start;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    column-gap: 48px;
+  }
+
+  .hero .lede {
+    max-width: 82ch;
+  }
+
+  .feature {
+    max-width: 90ch;
   }
 }
