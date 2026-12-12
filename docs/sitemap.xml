@@ -1,23 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://salvatoreenzo.github.io/publications.html</loc>
-    <lastmod>2026-04-03T09:46:43.806Z</lastmod>
-  </url>
-  <url>
-    <loc>https://salvatoreenzo.github.io/enseignement.html</loc>
-    <lastmod>2026-04-02T13:25:11.452Z</lastmod>
-  </url>
-  <url>
-    <loc>https://salvatoreenzo.github.io/contact.html</loc>
-    <lastmod>2026-04-02T13:35:29.473Z</lastmod>
-  </url>
-  <url>
-    <loc>https://salvatoreenzo.github.io/cv.html</loc>
-    <lastmod>2026-04-02T13:25:11.467Z</lastmod>
-  </url>
-  <url>
-    <loc>https://salvatoreenzo.github.io/index.html</loc>
-    <lastmod>2026-04-02T13:37:06.310Z</lastmod>
-  </url>
+  <url><loc>https://salvatoreenzo.github.io/</loc></url>
+  <url><loc>https://salvatoreenzo.github.io/publications.html</loc></url>
+  <url><loc>https://salvatoreenzo.github.io/enseignement.html</loc></url>
+  <url><loc>https://salvatoreenzo.github.io/contact.html</loc></url>
+  <url><loc>https://salvatoreenzo.github.io/cv.html</loc></url>
+  <url><loc>https://salvatoreenzo.github.io/en/</loc></url>
+  <url><loc>https://salvatoreenzo.github.io/en/publications.html</loc></url>
+  <url><loc>https://salvatoreenzo.github.io/en/enseignement.html</loc></url>
+  <url><loc>https://salvatoreenzo.github.io/en/contact.html</loc></url>
+  <url><loc>https://salvatoreenzo.github.io/en/cv.html</loc></url>
 </urlset>
