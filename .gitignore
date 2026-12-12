@@ -1,5 +1,5 @@
-.quarto/
-*_files/
-
-/.quarto/
-**/*.quarto_ipynb
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+*.tmp
