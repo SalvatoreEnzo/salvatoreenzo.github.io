@@ -126,3 +126,13 @@ strong { font-weight: 650; }
 .feature + .feature {margin-top:20px;padding-top:17px;border-top:1px solid var(--rule);}
 .site-nav {flex-wrap:wrap;row-gap:2px;}
 @media (max-width: 690px){.lang-switch{padding-left:6px;}}
+
+
+/* Desktop profile layout */
+@media (min-width: 1000px) {
+  .hero {
+    grid-template-columns: minmax(0, 690px) 230px;
+    column-gap: 44px;
+    justify-content: start;
+  }
+}
