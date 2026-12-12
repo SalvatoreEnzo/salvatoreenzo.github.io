@@ -119,3 +119,10 @@ strong { font-weight: 650; }
 @media (max-width: 540px) {
   .courses td:last-child small { white-space: normal; }
 }
+
+.lang-switch {display:inline-flex; align-items:center; gap:7px; padding-left:10px; border-left:1px solid var(--rule); white-space:nowrap; font-size:.8rem;}
+.lang-switch [aria-current] {font-weight:750;color:var(--text);}
+.lang-switch a {text-decoration:underline;}
+.feature + .feature {margin-top:20px;padding-top:17px;border-top:1px solid var(--rule);}
+.site-nav {flex-wrap:wrap;row-gap:2px;}
+@media (max-width: 690px){.lang-switch{padding-left:6px;}}
